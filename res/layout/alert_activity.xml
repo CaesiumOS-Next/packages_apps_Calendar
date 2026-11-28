@@ -32,14 +32,14 @@
         android:orientation="horizontal"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        style="?android:attr/buttonBarStyle">
+        style="?attr/buttonBarStyle">
 
         <Button
             android:id="@+id/dismiss_all"
             android:layout_width="0dip"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            style="?android:attr/buttonBarButtonStyle"
+            style="?attr/buttonBarButtonStyle"
             android:text="@string/dismiss_all_label" />
     </LinearLayout>
 </LinearLayout>

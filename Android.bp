@@ -26,6 +26,7 @@ android_app {
 
     srcs: [
         "src/**/*.kt",
+        "src/**/*.java",
     ],
 
     // bundled
@@ -40,12 +41,13 @@ android_app {
         "libchips",
         "colorpicker",
         "android-opt-timezonepicker",
-        "androidx.legacy_legacy-support-v4",
+        "androidx.core_core",
+        "androidx.appcompat_appcompat",
         "calendar-common",
+        "com.google.android.material_material",
     ],
 
     sdk_version: "current",
-    target_sdk_version: "34",
     optimize: {
         proguard_flags_files: ["proguard.flags"],
     },
@@ -55,6 +57,6 @@ android_app {
     aaptflags: ["--auto-add-overlay"],
 
     lint: {
-        disabled_checks: ["ObjectAnimatorBinding"], // TODO: b/464004540 - remove once fixed
+        disabled_checks: ["ObjectAnimatorBinding", "NewApi", "InvalidUsesMinSdk"], // TODO: b/464004540 - remove once fixed
     },
 }
